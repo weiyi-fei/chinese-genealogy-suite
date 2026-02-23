@@ -1,0 +1,367 @@
+{
+  "version": "1.0.0",
+  "appearance": {
+    "font": {
+      "family": "Microsoft YaHei",
+      "size": 14,
+      "weight": "normal",
+      "style": "normal"
+    },
+    "text": {
+      "color": "#2C3E50",
+      "size": 12,
+      "line_height": 1.2,
+      "_comment": "文本设置 - 控制文本的显示效果",
+      "_comment_color": "文本颜色，十六进制颜色代码，如: #2C3E50(深蓝灰), #000000(黑色), #FFFFFF(白色)",
+      "_comment_size": "文本大小，范围: 8-20，推荐: 10-14",
+      "_comment_line_height": "行高倍数，范围: 1.0-2.0，推荐: 1.2-1.5"
+    },
+    "node": {
+      "width": 120,
+      "height": 40,
+      "min_width": 80,
+      "min_height": 30,
+      "padding": 10,
+      "border_width": 1,
+      "border_radius": 5,
+      "spacing_x": 160,
+      "spacing_y": 60,
+      "spouse_extra_height": 50,
+      "badge_font_size": 10,
+      "margin_inner": 5,
+      "margin_outer": 10,
+      "_comment": "节点设置 - 控制族谱节点的外观和布局",
+      "_comment_width": "节点宽度(像素)，范围: 60-200，推荐: 100-150",
+      "_comment_height": "节点高度(像素)，范围: 20-100，推荐: 30-50",
+      "_comment_min_width": "最小宽度(像素)，防止节点过小",
+      "_comment_min_height": "最小高度(像素)，防止节点过小",
+      "_comment_padding": "内边距(像素)，文本与边框的距离",
+      "_comment_border_width": "边框宽度(像素)，0为无边框",
+      "_comment_border_radius": "边框圆角(像素)，0为直角",
+      "_comment_spacing_x": "水平间距(像素)，节点之间的水平距离",
+      "_comment_spacing_y": "垂直间距(像素)，节点之间的垂直距离",
+      "_comment_margin_inner": "节点内边距(像素)，文本与边框的距离",
+      "_comment_margin_outer": "节点外边距(像素)，节点之间的最小距离"
+    },
+    "colors": {
+      "level_colors": [
+        "#FFE6E6",
+        "#E6F3FF",
+        "#E6FFE6",
+        "#FFF0E6",
+        "#F0E6FF"
+      ],
+      "text_color": "#000000",
+      "line_color": "#7F8C8D",
+      "selected_color": "#E74C3C",
+      "hover_color": "#3498DB",
+      "background": "#FFFFFF",
+      "node_colors": [
+        "#40e6e6",
+        "#E6F3FF",
+        "#E6FFE6",
+        "#FFF0E6",
+        "#0066ff"
+      ],
+      "_comment_node_colors": "节点颜色数组，5级一轮回，用于区分不同代数",
+      "_comment": "颜色配置 - 控制系统的颜色方案",
+      "_comment_level_colors": "层级颜色数组，5级一轮回，用于区分不同代数",
+      "_comment_text_color": "文字颜色，当前设置: 红色",
+      "_comment_line_color": "连线颜色，当前设置: 灰蓝色",
+      "_comment_selected_color": "选中节点颜色，当前设置: 红色",
+      "_comment_hover_color": "悬停颜色，当前设置: 蓝色",
+      "_comment_background": "背景颜色，当前设置: 白色",
+      "text": "#2C3E50",
+      "_comment_text": "主题文本颜色，当前设置: 深蓝灰",
+      "primary": "#3498DB",
+      "_comment_primary": "主色调，当前设置: 蓝色",
+      "secondary": "#95A5A6",
+      "_comment_secondary": "辅助色，当前设置: 灰色",
+      "accent": "#E74C3C",
+      "_comment_accent": "强调色，当前设置: 红色"
+    },
+    "lines": {
+      "width": 3,
+      "color": "#7F8C8D",
+      "style": "solid",
+      "arrow_size": 8,
+      "connection_style": "curved",
+      "length_multiplier": 1.0,
+      "_comment": "连线设置 - 控制节点之间连线的外观",
+      "_comment_width": "连线宽度(像素)，范围: 1-5，推荐: 2-3",
+      "_comment_color": "连线颜色，十六进制颜色代码",
+      "_comment_style": "连线样式: solid(实线), dashed(虚线), dotted(点线)",
+      "_comment_arrow_size": "箭头大小(像素)，范围: 4-16",
+      "_comment_connection_style": "连接样式: straight(直线), curved(曲线), stepped(阶梯线)",
+      "_comment_length_multiplier": "连线长度倍数，范围: 0.5-2.0，1.0为正常长度"
+    },
+    "canvas": {
+      "background": "#F8F9FA",
+      "grid": {
+        "enabled": false,
+        "color": "#E9ECEF",
+        "size": 20,
+        "_comment": "网格设置 - 控制背景网格的显示",
+        "_comment_enabled": "是否显示网格，true为显示，false为隐藏",
+        "_comment_color": "网格颜色，通常比背景色稍深",
+        "_comment_size": "网格大小(像素)，推荐: 10-50"
+      },
+      "_comment": "画布设置 - 控制主画布的外观",
+      "_comment_background": "画布背景颜色，当前设置: 浅灰色"
+    },
+    "_comment": "外观配置 - 控制系统的视觉外观"
+  },
+  "system": {
+    "display": {
+      "screen_width": 1920,
+      "screen_height": 1080,
+      "dpi": 96,
+      "scale_factor": 1.0,
+      "fullscreen": false,
+      "window_size": "1920x1080",
+      "window_position": "center",
+      "_comment": "显示设置 - 控制屏幕显示和窗口设置",
+      "_comment_screen_width": "屏幕宽度(像素)，自动检测",
+      "_comment_screen_height": "屏幕高度(像素)，自动检测",
+      "_comment_dpi": "屏幕DPI，标准为96，高DPI屏幕可能为144或192",
+      "_comment_scale_factor": "缩放因子，范围: 0.5-3.0，1.0为正常大小",
+      "_comment_fullscreen": "是否全屏显示，true为全屏，false为窗口模式",
+      "_comment_window_size": "窗口大小，格式: 宽度x高度",
+      "_comment_window_position": "窗口位置: center(居中), top-left(左上), top-right(右上), bottom-left(左下), bottom-right(右下)"
+    },
+    "performance": {
+      "max_nodes": 1000,
+      "render_quality": "high",
+      "animation_enabled": true,
+      "auto_save": true,
+      "auto_save_interval": 300,
+      "_comment": "性能设置 - 控制系统性能和资源使用",
+      "_comment_max_nodes": "最大节点数，防止内存溢出，推荐: 500-2000",
+      "_comment_render_quality": "渲染质量: low(低), medium(中), high(高), ultra(超高)",
+      "_comment_animation_enabled": "是否启用动画效果，true为启用，false为禁用",
+      "_comment_auto_save": "是否启用自动保存，true为启用，false为禁用",
+      "_comment_auto_save_interval": "自动保存间隔(秒)，推荐: 60-600"
+    },
+    "layout": {
+      "auto_layout": true,
+      "layout_algorithm": "hierarchical",
+      "spacing_multiplier": 1.0,
+      "compact_mode": false,
+      "_comment": "布局设置 - 控制节点的布局算法和排列方式",
+      "_comment_auto_layout": "是否启用自动布局，true为启用，false为手动布局",
+      "_comment_layout_algorithm": "布局算法: hierarchical(层次化), force-directed(力导向), tree(树形), circular(圆形)",
+      "_comment_spacing_multiplier": "间距倍数，范围: 0.5-3.0，1.0为正常间距",
+      "_comment_compact_mode": "是否启用紧凑模式，true为紧凑，false为宽松"
+    },
+    "_comment": "系统配置 - 控制系统的运行参数和性能设置"
+  },
+  "ui": {
+    "toolbar": {
+      "enabled": true,
+      "position": "top",
+      "style": "modern",
+      "buttons": [
+        "new",
+        "open",
+        "save",
+        "save_as",
+        "separator",
+        "add_person",
+        "add_spouse",
+        "add_child",
+        "separator",
+        "edit",
+        "delete",
+        "search",
+        "separator",
+        "zoom_in",
+        "zoom_out",
+        "fit_to_screen",
+        "separator",
+        "settings",
+        "help"
+      ],
+      "_comment": "工具栏设置 - 控制工具栏的显示和按钮配置",
+      "_comment_enabled": "是否启用工具栏，true为显示，false为隐藏",
+      "_comment_position": "工具栏位置: top(顶部), bottom(底部), left(左侧), right(右侧)",
+      "_comment_style": "工具栏样式: modern(现代), classic(经典), minimal(简约)",
+      "_comment_buttons": "工具栏按钮配置，separator为分隔符"
+    },
+    "statusbar": {
+      "enabled": true,
+      "position": "bottom",
+      "show_node_count": true,
+      "show_zoom_level": true,
+      "show_cursor_position": true,
+      "_comment": "状态栏设置 - 控制状态栏的显示内容",
+      "_comment_enabled": "是否启用状态栏，true为显示，false为隐藏",
+      "_comment_position": "状态栏位置: bottom(底部), top(顶部)",
+      "_comment_show_node_count": "是否显示节点数量，true为显示，false为隐藏",
+      "_comment_show_zoom_level": "是否显示缩放级别，true为显示，false为隐藏",
+      "_comment_show_cursor_position": "是否显示光标位置，true为显示，false为隐藏"
+    },
+    "info_panel": {
+      "enabled": true,
+      "position": "right",
+      "width": 800,
+      "collapsible": true,
+      "show_person_details": true,
+      "show_relationships": true,
+      "show_statistics": true,
+      "_comment": "信息面板设置 - 控制右侧信息面板的显示",
+      "_comment_enabled": "是否启用信息面板，true为显示，false为隐藏",
+      "_comment_position": "信息面板位置: right(右侧), left(左侧)",
+      "_comment_width": "信息面板宽度(像素)，范围: 200-500",
+      "_comment_collapsible": "是否可折叠，true为可折叠，false为固定",
+      "_comment_show_person_details": "是否显示人物详情，true为显示，false为隐藏",
+      "_comment_show_relationships": "是否显示关系信息，true为显示，false为隐藏",
+      "_comment_show_statistics": "是否显示统计信息，true为显示，false为隐藏"
+    },
+    "menu": {
+      "style": "modern",
+      "show_shortcuts": true,
+      "grouped": true,
+      "_comment": "菜单设置 - 控制菜单栏的样式和显示",
+      "_comment_style": "菜单样式: modern(现代), classic(经典), native(原生)",
+      "_comment_show_shortcuts": "是否显示快捷键，true为显示，false为隐藏",
+      "_comment_grouped": "是否分组显示，true为分组，false为平铺"
+    },
+    "_comment": "界面配置 - 控制用户界面的显示和布局"
+  },
+  "themes": {
+    "_comment": "主题配置 - 预设的主题方案，用户可以选择不同的主题",
+    "default": {
+      "_comment": "默认主题 - 经典简洁的默认主题",
+      "name": "默认主题",
+      "description": "经典简洁的默认主题",
+      "colors": {
+        "background": "#FFFFFF",
+        "text": "#2C3E50",
+        "primary": "#3498DB",
+        "secondary": "#95A5A6",
+        "accent": "#E74C3C"
+      }
+    },
+    "warm": {
+      "_comment": "温暖主题 - 温馨舒适的暖色调主题",
+      "name": "温暖主题",
+      "description": "温馨舒适的暖色调主题",
+      "colors": {
+        "background": "#FFF8F0",
+        "text": "#8B4513",
+        "primary": "#FF6B6B",
+        "secondary": "#CD853F",
+        "accent": "#FF4500"
+      }
+    },
+    "cool": {
+      "_comment": "清新主题 - 清爽的冷色调主题",
+      "name": "清新主题",
+      "description": "清爽的冷色调主题",
+      "colors": {
+        "background": "#F0F8FF",
+        "text": "#2F4F4F",
+        "primary": "#4682B4",
+        "secondary": "#708090",
+        "accent": "#20B2AA"
+      }
+    },
+    "dark": {
+      "_comment": "深色主题 - 护眼的深色主题",
+      "name": "深色主题",
+      "description": "护眼的深色主题",
+      "colors": {
+        "background": "#2C3E50",
+        "text": "#ECF0F1",
+        "primary": "#3498DB",
+        "secondary": "#7F8C8D",
+        "accent": "#E74C3C"
+      }
+    },
+    "professional": {
+      "_comment": "专业主题 - 商务专业风格主题",
+      "name": "专业主题",
+      "description": "商务专业风格主题",
+      "colors": {
+        "background": "#F8F9FA",
+        "text": "#343A40",
+        "primary": "#007BFF",
+        "secondary": "#6C757D",
+        "accent": "#DC3545"
+      }
+    }
+  },
+  "desktop_environments": {
+    "_comment": "桌面环境适配 - 针对不同操作系统的优化设置",
+    "windows": {
+      "_comment": "Windows系统适配设置",
+      "font_rendering": "cleartype",
+      "_comment_font_rendering": "字体渲染方式: cleartype(清晰字体), gdi(传统GDI), directwrite(直接写入)",
+      "dpi_awareness": true,
+      "_comment_dpi_awareness": "DPI感知，true为启用，false为禁用",
+      "window_effects": true,
+      "_comment_window_effects": "窗口效果，true为启用，false为禁用",
+      "taskbar_integration": true,
+      "_comment_taskbar_integration": "任务栏集成，true为启用，false为禁用"
+    },
+    "linux": {
+      "_comment": "Linux系统适配设置",
+      "desktop_environment": "gnome",
+      "_comment_desktop_environment": "桌面环境: gnome, kde, xfce, lxde, mate, unknown",
+      "font_rendering": "subpixel",
+      "_comment_font_rendering": "字体渲染方式: subpixel(子像素), grayscale(灰度), monochrome(单色)",
+      "theme_integration": true,
+      "_comment_theme_integration": "主题集成，true为启用，false为禁用",
+      "window_manager": "auto_detect",
+      "_comment_window_manager": "窗口管理器: auto_detect(自动检测), metacity, kwin, xfwm4, openbox"
+    },
+    "macos": {
+      "_comment": "macOS系统适配设置",
+      "font_rendering": "native",
+      "_comment_font_rendering": "字体渲染方式: native(原生), quartz(石英), coretext(核心文本)",
+      "retina_support": true,
+      "_comment_retina_support": "Retina显示支持，true为启用，false为禁用",
+      "menu_bar_integration": true,
+      "_comment_menu_bar_integration": "菜单栏集成，true为启用，false为禁用",
+      "window_style": "native",
+      "_comment_window_style": "窗口样式: native(原生), unified(统一), textured(纹理)"
+    }
+  },
+  "accessibility": {
+    "high_contrast": false,
+    "large_fonts": false,
+    "keyboard_navigation": true,
+    "screen_reader_support": true,
+    "color_blind_friendly": false,
+    "focus_indicators": true,
+    "_comment": "无障碍配置 - 为有特殊需求的用户提供辅助功能",
+    "_comment_high_contrast": "高对比度模式，true为启用，false为禁用",
+    "_comment_large_fonts": "大字体模式，true为启用，false为禁用",
+    "_comment_keyboard_navigation": "键盘导航，true为启用，false为禁用",
+    "_comment_screen_reader_support": "屏幕阅读器支持，true为启用，false为禁用",
+    "_comment_color_blind_friendly": "色盲友好模式，true为启用，false为禁用",
+    "_comment_focus_indicators": "焦点指示器，true为启用，false为禁用"
+  },
+  "advanced": {
+    "debug_mode": false,
+    "logging_level": "info",
+    "performance_monitoring": false,
+    "experimental_features": false,
+    "custom_styles": false,
+    "plugin_support": false,
+    "_comment": "高级配置 - 开发者选项和实验性功能",
+    "_comment_debug_mode": "调试模式，true为启用，false为禁用",
+    "_comment_logging_level": "日志级别: debug(调试), info(信息), warning(警告), error(错误)",
+    "_comment_performance_monitoring": "性能监控，true为启用，false为禁用",
+    "_comment_experimental_features": "实验性功能，true为启用，false为禁用",
+    "_comment_custom_styles": "自定义样式，true为启用，false为禁用",
+    "_comment_plugin_support": "插件支持，true为启用，false为禁用"
+  },
+  "_comment": "族谱录入系统部署配置文件 - 包含外观、系统、界面、主题等所有配置项",
+  "last_updated": "2025-01-27",
+  "description": "族谱录入系统部署配置文件",
+  "last_opened_file": "/media/qq/cbb3d9fc-c720-47d7-b216-aaa3a4d0b90a/族谱/family_tree_8/韦氏山涛_v2.db",
+  "_comment_last_opened_file": "最后打开的文件路径，程序启动时自动打开此文件",
+  "window_geometry": "3708x1964+10+-46",
+  "_comment_window_geometry": "窗口几何信息，格式: 宽度x高度+x坐标+y坐标"
+}

@@ -1,0 +1,17 @@
+# 族谱思维导图录入系统依赖包
+# Python标准库已包含所需的模块：
+# - tkinter (GUI界面)
+# - sqlite3 (数据库)
+# - datetime (日期处理)
+# - os (操作系统接口)
+
+# 必需依赖包：
+Pillow>=8.0.0  # 图像处理（显示肖像图片和导出图片功能）
+
+# 可选依赖包（用于导出PDF功能）：
+reportlab>=3.6.0  # PDF生成库（用于导出PDF功能）
+
+# 其他可选功能：
+# matplotlib>=3.7.0  # 图表绘制（如果需要族谱图表）
+numpy>=1.24.0  # svgpathtools 依赖（刻字机/折线输出）
+svgpathtools>=1.7.2  # PostScript/SVG 转折线/HPGL 工具链

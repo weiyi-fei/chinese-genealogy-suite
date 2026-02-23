@@ -1,0 +1,16 @@
+{
+  "font_family": "Microsoft YaHei",
+  "font_size": 16,
+  "canvas_bg": "#FFF8F0",
+  "node_colors": [
+    "#FFE4B5",
+    "#FFDAB9",
+    "#FFE4E1",
+    "#F0E68C",
+    "#DDA0DD"
+  ],
+  "text_color": "#8B4513",
+  "line_color": "#CD853F",
+  "selected_color": "#FF4500",
+  "theme": "温暖"
+}

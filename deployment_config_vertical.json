@@ -1,0 +1,140 @@
+{
+  "version": "1.0.0",
+  "appearance": {
+    "font": {
+      "family": "Microsoft YaHei",
+      "size": 24,
+      "weight": "normal",
+      "style": "normal"
+    },
+    "text": {
+      "color": "#2C3E50",
+      "size": 12,
+      "line_height": 1.2
+    },
+    "node": {
+      "width": 200,
+      "height": 60,
+      "min_width": 80,
+      "min_height": 30,
+      "padding": 10,
+      "border_width": 1,
+      "border_radius": 5,
+      "spacing_x": 200,
+      "spacing_y": 60,
+      "spouse_extra_height": 20,
+      "badge_font_size": 10,
+      "margin_inner": 5,
+      "margin_outer": 10
+    },
+    "colors": {
+      "level_colors": [
+        "#FFE6E6",
+        "#E6F3FF",
+        "#E6FFE6",
+        "#FFF0E6",
+        "#F0E6FF"
+      ],
+      "text_color": "#2C3E50",
+      "line_color": "#7F8C8D",
+      "selected_color": "#E74C3C",
+      "hover_color": "#3498DB",
+      "background": "#FFFFFF"
+    },
+    "lines": {
+      "width": 2,
+      "color": "#7F8C8D",
+      "style": "solid",
+      "arrow_size": 8,
+      "connection_style": "curved",
+      "length_multiplier": 1.0
+    },
+    "canvas": {
+      "background": "#F8F9FA",
+      "grid": {
+        "enabled": false,
+        "color": "#E9ECEF",
+        "size": 20
+      }
+    }
+  },
+  "system": {
+    "display": {
+      "screen_width": 1920,
+      "screen_height": 1080,
+      "dpi": 96,
+      "scale_factor": 1.0,
+      "fullscreen": false,
+      "window_size": "1200x800",
+      "window_position": "center"
+    },
+    "performance": {
+      "max_nodes": 1000,
+      "render_quality": "high",
+      "animation_enabled": true,
+      "auto_save": true,
+      "auto_save_interval": 300
+    },
+    "layout": {
+      "auto_layout": true,
+      "layout_algorithm": "hierarchical",
+      "spacing_multiplier": 1.0,
+      "compact_mode": false
+    }
+  },
+  "ui": {
+    "toolbar": {
+      "enabled": true,
+      "position": "top",
+      "style": "modern",
+      "buttons": []
+    },
+    "statusbar": {
+      "enabled": true,
+      "position": "bottom",
+      "show_node_count": true,
+      "show_zoom_level": true,
+      "show_cursor_position": true
+    },
+    "info_panel": {
+      "enabled": true,
+      "position": "right",
+      "width": 300,
+      "collapsible": true,
+      "show_person_details": true,
+      "show_relationships": true,
+      "show_statistics": true
+    },
+    "menu": {
+      "style": "modern",
+      "show_shortcuts": true,
+      "grouped": true
+    }
+  },
+  "themes": {},
+  "desktop_environments": {
+    "linux": {
+      "desktop_environment": "gnome"
+    },
+    "windows": {},
+    "macos": {}
+  },
+  "accessibility": {
+    "high_contrast": false,
+    "large_fonts": false,
+    "keyboard_navigation": true,
+    "screen_reader_support": true,
+    "color_blind_friendly": false,
+    "focus_indicators": true
+  },
+  "advanced": {
+    "debug_mode": false,
+    "logging_level": "info",
+    "performance_monitoring": false,
+    "experimental_features": false,
+    "custom_styles": false,
+    "plugin_support": false
+  },
+  "window_geometry": "2094x3734+5+-23",
+  "last_opened_file": "/media/qq/cbb3d9fc-c720-47d7-b216-aaa3a4d0b90a/family_tree_8/888.db"
+}
